@@ -14,17 +14,16 @@
 
   <!-- En-tête (modèle « Headers » de Bootstrap) -->
   <header class="bg-body border-bottom sticky-top">
-    <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3">
-      <div class="col-md-3"></div>
-      <ul class="nav nav-pills col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+    <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-2 gap-lg-0 py-3">
+      <div class="col-lg-2 d-none d-lg-block"></div>
+      <ul class="nav nav-pills col-12 col-lg-auto justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link">Projets</a></li>
-
         <li class="nav-item"><a href="competences.html" class="nav-link active" aria-current="page">Compétences</a></li>
         <li class="nav-item"><a href="veille.html" class="nav-link">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
-      <div class="col-md-3 text-md-end">
+      <div class="col-12 col-lg-2 d-flex justify-content-center justify-content-lg-end">
         <a class="btn btn-outline-secondary" href="https://github.com/vbeaud30" target="_blank"
           rel="noopener noreferrer"><i class="fa-brands fa-github me-2"></i>GitHub</a>
       </div>
@@ -37,15 +36,18 @@
     <div class="col-lg-6 mx-auto">
       <p class="lead text-body-secondary mb-0">Retrouvez les langages de développement, les technologies et les outils
         que j’étudie et que j’utilise dans le cadre de ma formation en BTS SIO SLAM.</p>
+      <p class="small text-body-secondary mt-3 mb-0"><i class="fa-solid fa-hand-pointer me-1"></i>Clique sur une compétence pour afficher le détail.</p>
     </div>
   </section>
 
   <main class="container px-4 pb-5 flex-grow-1">
 
     <h2 class="fs-3 pb-2 border-bottom mb-4">Développement</h2>
+    <!-- ✏️ Niveau (en %) : change la valeur de data-niveau sur chaque carte. Sans data-niveau, aucune barre n’est affichée. -->
     <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="60">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
@@ -55,10 +57,14 @@
               d’applications.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Application</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « C# / WPF » : modifie-le ici -->
+          <div class="infos d-none"><p>C# est un langage orienté objet de Microsoft. WPF permet de créer des interfaces graphiques de bureau pour Windows. Je les utilise avec .NET 10 pour réaliser des applications : classes, objets, logique et fenêtres.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de développement du BTS SIO option SLAM</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="70">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
@@ -67,10 +73,29 @@
             <p class="small text-body-secondary">Traitement côté serveur et création de pages web dynamiques.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Back-end</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « PHP » : modifie-le ici -->
+          <div class="infos d-none"><p>PHP est un langage exécuté côté serveur : il traite les formulaires, communique avec la base de données et génère des pages web dynamiques.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Stage à la DSIN : application de supervision de base de données</li><li>Projet scolaire PHP / MVC : optimisation de l’eau pour les agriculteurs</li><li>Projet personnel : application PHP de cybersécurité</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="25">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-brands fa-python"></i></div>
+            <h3 class="h5 fw-bold">Python</h3>
+            <p class="small text-body-secondary">Langage simple et polyvalent, utilisé pour l’analyse de données et l’automatisation.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Langage</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Python » : modifie-le ici -->
+          <div class="infos d-none"><p>Python est un langage lisible et polyvalent, très utilisé pour l’analyse de données, l’automatisation et les scripts. C’est l’un des outils que je vise pour me spécialiser dans l’analyse de données.</p><p class="mb-1"><strong>Mon objectif :</strong></p><ul class="mb-0"><li>Collecter, organiser et analyser des données pour aider à la prise de décision</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="80">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
@@ -79,10 +104,14 @@
             <p class="small text-body-secondary">Structure des pages web, contenus et formulaires.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Web</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « HTML » : modifie-le ici -->
+          <div class="infos d-none"><p>HTML est le langage qui structure une page web : titres, paragraphes, liens, images et formulaires. Il se combine avec CSS pour le style.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="65">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
@@ -91,6 +120,41 @@
             <p class="small text-body-secondary">Requêtes SQL, manipulation et gestion des bases de données.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Données</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « SQL » : modifie-le ici -->
+          <div class="infos d-none"><p>SQL sert à interroger et à manipuler une base de données : créer des tables, insérer, modifier, supprimer et rechercher des données avec des requêtes.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données (MySQL)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="55">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-solid fa-sitemap"></i></div>
+            <h3 class="h5 fw-bold">MVC</h3>
+            <p class="small text-body-secondary">Organisation du code en Modèle, Vue et Contrôleur pour séparer les données, l’affichage et la logique.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Architecture</span>
+          </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « MVC » : modifie-le ici -->
+          <div class="infos d-none"><p>MVC (Modèle – Vue – Contrôleur) est une façon d’organiser une application : le modèle gère les données, la vue affiche les pages et le contrôleur fait le lien entre les deux. Le code est plus clair et plus facile à faire évoluer.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Projet scolaire PHP / MVC : optimisation de l’eau pour les agriculteurs</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="50">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-solid fa-bolt"></i></div>
+            <h3 class="h5 fw-bold">Triggers</h3>
+            <p class="small text-body-secondary">Déclencheurs SQL exécutés automatiquement lors d’une insertion, d’une modification ou d’une suppression.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Base de données</span>
+          </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Triggers » : modifie-le ici -->
+          <div class="infos d-none"><p>Un trigger (déclencheur) est un bout de code SQL stocké dans la base de données et exécuté automatiquement lorsqu’un événement se produit sur une table : insertion, modification ou suppression. Il permet par exemple de vérifier des règles ou de garder un historique.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données (MySQL)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
     </div>
@@ -98,7 +162,8 @@
     <h2 class="fs-3 pb-2 border-bottom mb-4">Environnements & outils</h2>
     <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -108,10 +173,14 @@
               WPF.</p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">IDE</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Visual Studio » : modifie-le ici -->
+          <div class="infos d-none"><p>Environnement de développement complet de Microsoft : éditeur, débogueur et outils pour créer des applications C# et WPF.</p><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -121,10 +190,14 @@
             </p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">IDE</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Visual Studio Code » : modifie-le ici -->
+          <div class="infos d-none"><p>Éditeur de code léger et extensible, utilisé pour les projets web en HTML, CSS et PHP.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -134,10 +207,14 @@
             </p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">Base de données</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « SSMS » : modifie-le ici -->
+          <div class="infos d-none"><p>SQL Server Management Studio : outil pour gérer une base de données SQL Server, écrire et exécuter des requêtes SQL.</p><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -147,10 +224,14 @@
               UML</p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">Modélisation</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Looping » : modifie-le ici -->
+          <div class="infos d-none"><p>Looping est un logiciel de modélisation de bases de données : il permet de dessiner un MCD ou un schéma UML, puis d’en déduire les tables.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -160,10 +241,14 @@
               prédéfinis.</p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">Framework CSS</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Bootstrap » : modifie-le ici -->
+          <div class="infos d-none"><p>Bootstrap est un framework CSS qui fournit une grille et des composants prêts à l’emploi (boutons, cartes, menus) pour créer des interfaces responsives.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-success mb-3">
@@ -172,6 +257,9 @@
             <p class="small text-body-secondary">Gestion des versions et suivi des modifications du code.</p>
             <span class="badge rounded-pill bg-success-subtle text-success-emphasis fw-medium">Versioning</span>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Git » : modifie-le ici -->
+          <div class="infos d-none"><p>Git est un outil de gestion de versions : il garde l’historique des modifications du code et facilite le travail à plusieurs. Les projets peuvent être publiés sur GitHub.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio (GitHub : vbeaud30)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
     </div>
@@ -179,7 +267,8 @@
     <h2 class="fs-3 pb-2 border-bottom mb-4">Systèmes & virtualisation</h2>
     <div class="row row-cols-1 row-cols-md-2 g-4">
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4 d-flex align-items-start gap-3">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-warning">
@@ -190,10 +279,14 @@
                 l’administration système.</p>
             </div>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Linux » : modifie-le ici -->
+          <div class="infos d-none"><p>Linux est un système d’exploitation libre très utilisé sur les serveurs. J’y découvre les commandes du terminal et les bases de l’administration système.</p><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
-        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
           <div class="card-body p-4 d-flex align-items-start gap-3">
             <div
               class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-warning">
@@ -204,6 +297,9 @@
               </p>
             </div>
           </div>
+        
+          <!-- ✏️ Texte affiché quand on clique sur la carte « VirtualBox » : modifie-le ici -->
+          <div class="infos d-none"><p>VirtualBox permet de créer des machines virtuelles : on peut tester un système (par exemple Linux) sans modifier son ordinateur.</p><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
     </div>
@@ -212,19 +308,44 @@
 
   <!-- Pied de page (modèle « Footers » de Bootstrap) -->
   <div class="container">
-    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
-      <p class="col-md-4 mb-0 text-body-secondary">&copy; 2026 Valentin Beaud</p>
-      <div class="col-md-4"></div>
-      <ul class="nav col-md-4 justify-content-end">
+    <footer class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-2 py-3 my-4 border-top">
+      <p class="mb-0 text-body-secondary">&copy; 2026 Valentin Beaud</p>
+      <ul class="nav justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Accueil</a></li>
-        <li class="nav-item"><a href="projets.html" class="nav-link px-2 text-body-secondary">Projet</a></li>
-
+        <li class="nav-item"><a href="projets.html" class="nav-link px-2 text-body-secondary">Projets</a></li>
         <li class="nav-item"><a href="competences.html" class="nav-link px-2 text-body-secondary">Compétences</a></li>
-        <li class="nav-item"><a href="veille.html" class="nav-link px-2 text-body-secondary">Veille</a></li>
+        <li class="nav-item"><a href="veille.html" class="nav-link px-2 text-body-secondary">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
       </ul>
     </footer>
   </div>
+
+  <!-- Fenêtre de détails (remplie automatiquement par js/competences.js) -->
+  <div class="modal fade" id="modalCompetence" tabindex="-1" aria-labelledby="modalCompetenceTitre" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 shadow">
+        <div class="modal-header border-0 pb-0">
+          <span id="modalCompetenceIcone"></span>
+          <h2 class="modal-title h4 fw-bold ms-3" id="modalCompetenceTitre"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <div id="modalCompetenceCorps"></div>
+          <div id="modalCompetenceNiveau" class="mt-3 d-none">
+            <div class="d-flex justify-content-between small fw-bold mb-1">
+              <span>Mon niveau</span><span id="modalCompetenceNiveauTexte"></span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Mon niveau" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar" id="modalCompetenceBarre"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/competences.js"></script>
 </body>
 
 </html>

@@ -9,20 +9,20 @@ Portfolio personnel d’un étudiant en **BTS SIO option SLAM** (Solutions Logic
 | Page | Fichier | Contenu |
 | --- | --- | --- |
 | Accueil | `index.html` | Présentation, parcours (formation, expériences, objectifs) |
-| Projets | `projets.html` | Stage à la DSIN et autres réalisations |
+| Projets | `projets.html` | Projets de stage, d’école et personnels, avec filtre par catégorie |
 | Compétences | `competences.html` | Langages, outils, systèmes et virtualisation |
 | Veille techno | `veille.html` | Veille sur les agents IA : informations clés, dates et sources |
 | Contact | `contact.html` | E-mail, GitHub, LinkedIn |
 
 ## Fonctionnalités
 
-- Site statique en HTML et CSS, sans JavaScript
+- Site statique en HTML et CSS, avec un peu de JavaScript (filtre Tout / Stage / École / Perso sur la page Projets, fenêtre de détails sur la page Compétences)
 - Design responsive (ordinateur, tablette, mobile)
 - CV téléchargeable en PDF
 
 ## Technologies
 
-- HTML5 et CSS3
+- HTML5, CSS3 et JavaScript
 - [Bootstrap 5.3](https://getbootstrap.com/) (grille, composants)
 - [Font Awesome 6](https://fontawesome.com/) (icônes)
 - Police [DM Sans](https://fonts.google.com/specimen/DM+Sans) (Google Fonts)
@@ -38,6 +38,9 @@ Portfolio/
 ├── contact.html
 ├── css/
 │   └── style.css        # Styles personnalisés (par-dessus Bootstrap)
+├── js/
+│   ├── projets.js       # Filtre des projets (JavaScript simple)
+│   └── competences.js   # Fenêtre de détails des compétences
 └── Documents/
     └── CV/              # CV au format PDF
 ```

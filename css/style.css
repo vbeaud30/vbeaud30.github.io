@@ -13,3 +13,6 @@
 .timeline-item { position: relative; }
 .timeline-item::before { content: ""; position: absolute; left: -2.1rem; top: 1.6rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--bs-primary); border: 3px solid var(--bs-body-tertiary-bg); box-shadow: 0 0 0 2px var(--bs-primary); }
 .timeline-date { white-space: nowrap; }
+
+/* Cartes cliquables (page Compétences) */
+.card[data-bs-toggle="modal"] { cursor: pointer; }
