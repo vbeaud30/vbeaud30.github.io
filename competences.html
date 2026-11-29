@@ -44,7 +44,6 @@
   <main class="container px-4 pb-5 flex-grow-1">
 
     <h2 class="fs-3 pb-2 border-bottom mb-4">Développement</h2>
-    <!-- ✏️ Niveau (en %) : change la valeur de data-niveau sur chaque carte. Sans data-niveau, aucune barre n’est affichée. -->
     <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
       <div class="col">
         <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
@@ -74,7 +73,7 @@
             <p class="small text-body-secondary">Classes, objets, attributs et méthodes pour organiser le code.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Concept</span>
           </div>
-          <!-- ✏️ Texte affiché quand on clique sur la carte « POO » : modifie-le ici (ajoute à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <!-- ✏️ Texte affiché quand on clique sur la carte « POO » : modifie-le ici -->
           <div class="infos d-none"><p>La programmation orientée objet organise le code en classes et en objets, avec des attributs (les données) et des méthodes (les actions). Le code est plus clair et réutilisable.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de développement en C#</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
@@ -136,7 +135,7 @@
             <p class="small text-body-secondary">Mise en forme des pages : couleurs, marges, mise en page et responsive.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Web</span>
           </div>
-          <!-- ✏️ Texte affiché quand on clique sur la carte « CSS » : modifie-le ici (ajoute à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <!-- ✏️ Texte affiché quand on clique sur la carte « CSS » : modifie-le ici -->
           <div class="infos d-none"><p>CSS décrit l’apparence d’une page web : couleurs, polices, marges, mise en page et adaptation aux différentes tailles d’écran.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio (avec Bootstrap)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
@@ -151,7 +150,7 @@
             <p class="small text-body-secondary">Interactions dans les pages : filtres, fenêtres et animations.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Web</span>
           </div>
-          <!-- ✏️ Texte affiché quand on clique sur la carte « JavaScript » : modifie-le ici (ajoute à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <!-- ✏️ Texte affiché quand on clique sur la carte « JavaScript » : modifie-le ici -->
           <div class="infos d-none"><p>JavaScript est le langage qui rend une page web interactive : réagir à un clic, modifier le contenu, filtrer une liste.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio : filtre des projets et fenêtres de détails des compétences</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
@@ -182,7 +181,7 @@
             <p class="small text-body-secondary">Système de gestion de bases de données relationnelles.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Base de données</span>
           </div>
-          <!-- ✏️ Texte affiché quand on clique sur la carte « MySQL » : modifie-le ici (ajoute à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <!-- ✏️ Texte affiché quand on clique sur la carte « MySQL » : modifie-le ici -->
           <div class="infos d-none"><p>MySQL est un système de gestion de bases de données relationnelles : il stocke les données dans des tables et se pilote avec le langage SQL.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
@@ -229,7 +228,7 @@
             <p class="small text-body-secondary">Protéger les applications et les données.</p>
             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Sécurité</span>
           </div>
-          <!-- ✏️ Texte affiché quand on clique sur la carte « Cybersécurité » : modifie-le ici (ajoute à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Cybersécurité » : modifie-le ici -->
           <div class="infos d-none"><p>La cybersécurité regroupe les pratiques qui protègent les applications, les données et les systèmes contre les erreurs et les attaques.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>TP scolaire : application PHP de cybersécurité (sécurisation à chaque séance, bonnes pratiques)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
@@ -407,14 +406,6 @@
         </div>
         <div class="modal-body">
           <div id="modalCompetenceCorps"></div>
-          <div id="modalCompetenceNiveau" class="mt-3 d-none">
-            <div class="d-flex justify-content-between small fw-bold mb-1">
-              <span>Mon niveau</span><span id="modalCompetenceNiveauTexte"></span>
-            </div>
-            <div class="progress" role="progressbar" aria-label="Mon niveau" aria-valuemin="0" aria-valuemax="100">
-              <div class="progress-bar" id="modalCompetenceBarre"></div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
