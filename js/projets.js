@@ -28,6 +28,11 @@ boutons.forEach(function (bouton) {
     : document.querySelectorAll('[data-categorie="' + filtre + '"]').length;
   bouton.querySelector('.compteur').textContent = nombre;
 
+  // Aucun projet dans cette catégorie : on cache le bouton (il réapparaît dès qu'un projet est ajouté)
+  if (nombre === 0) {
+    bouton.classList.add('d-none');
+  }
+
   bouton.addEventListener('click', function () {
     afficher(filtre);
   });

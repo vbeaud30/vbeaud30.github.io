@@ -14,8 +14,9 @@
 
   <!-- En-tête (modèle « Headers » de Bootstrap) -->
   <header class="bg-body border-bottom sticky-top">
-    <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-2 gap-lg-0 py-3">
-      <div class="col-lg-2 d-none d-lg-block"></div>
+    <!-- 3 blocs : vide | menu | GitHub. Les deux blocs des côtés ont la même largeur (col-lg), donc le menu est toujours centré. -->
+    <div class="container d-flex flex-wrap align-items-center justify-content-center gap-2 gap-lg-0 py-3">
+      <div class="col-lg d-none d-lg-block"></div>
       <ul class="nav nav-pills col-12 col-lg-auto justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link">Projets</a></li>
@@ -23,7 +24,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
-      <div class="col-12 col-lg-2 d-flex justify-content-center justify-content-lg-end">
+      <div class="col-12 col-lg d-flex justify-content-center justify-content-lg-end">
         <a class="btn btn-outline-secondary" href="https://github.com/vbeaud30" target="_blank"
           rel="noopener noreferrer"><i class="fa-brands fa-github me-2"></i>GitHub</a>
       </div>
@@ -64,6 +65,21 @@
       </div>
       <div class="col">
         <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-solid fa-shapes"></i></div>
+            <h3 class="h5 fw-bold">POO</h3>
+            <p class="small text-body-secondary">Classes, objets, attributs et méthodes pour organiser le code.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Concept</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « POO » : modifie-le ici (ajoute data-niveau="50" à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <div class="infos d-none"><p>La programmation orientée objet organise le code en classes et en objets, avec des attributs (les données) et des méthodes (les actions). Le code est plus clair et réutilisable.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de développement en C#</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
           data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="70">
           <div class="card-body p-4">
             <div
@@ -75,7 +91,7 @@
           </div>
         
           <!-- ✏️ Texte affiché quand on clique sur la carte « PHP » : modifie-le ici -->
-          <div class="infos d-none"><p>PHP est un langage exécuté côté serveur : il traite les formulaires, communique avec la base de données et génère des pages web dynamiques.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Stage à la DSIN : application de supervision de base de données</li><li>Projet scolaire PHP / MVC : optimisation de l’eau pour les agriculteurs</li><li>Projet personnel : application PHP de cybersécurité</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+          <div class="infos d-none"><p>PHP est un langage exécuté côté serveur : il traite les formulaires, communique avec la base de données et génère des pages web dynamiques.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Stage à la DSIN : application de supervision de base de données</li><li>Projet scolaire PHP / MVC : optimisation de l’eau pour les agriculteurs</li><li>TP scolaire : application PHP de cybersécurité (sécurisation à chaque séance, bonnes pratiques)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
@@ -111,6 +127,36 @@
       </div>
       <div class="col">
         <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-brands fa-css3-alt"></i></div>
+            <h3 class="h5 fw-bold">CSS</h3>
+            <p class="small text-body-secondary">Mise en forme des pages : couleurs, marges, mise en page et responsive.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Web</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « CSS » : modifie-le ici (ajoute data-niveau="50" à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <div class="infos d-none"><p>CSS décrit l’apparence d’une page web : couleurs, polices, marges, mise en page et adaptation aux différentes tailles d’écran.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio (avec Bootstrap)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-brands fa-js"></i></div>
+            <h3 class="h5 fw-bold">JavaScript</h3>
+            <p class="small text-body-secondary">Interactions dans les pages : filtres, fenêtres et animations.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Web</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « JavaScript » : modifie-le ici (ajoute data-niveau="50" à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <div class="infos d-none"><p>JavaScript est le langage qui rend une page web interactive : réagir à un clic, modifier le contenu, filtrer une liste.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Ce portfolio : filtre des projets et fenêtres de détails des compétences</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
           data-bs-toggle="modal" data-bs-target="#modalCompetence" data-niveau="65">
           <div class="card-body p-4">
             <div
@@ -123,6 +169,21 @@
         
           <!-- ✏️ Texte affiché quand on clique sur la carte « SQL » : modifie-le ici -->
           <div class="infos d-none"><p>SQL sert à interroger et à manipuler une base de données : créer des tables, insérer, modifier, supprimer et rechercher des données avec des requêtes.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données (MySQL)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-solid fa-table-list"></i></div>
+            <h3 class="h5 fw-bold">MySQL</h3>
+            <p class="small text-body-secondary">Système de gestion de bases de données relationnelles.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Base de données</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « MySQL » : modifie-le ici (ajoute data-niveau="50" à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <div class="infos d-none"><p>MySQL est un système de gestion de bases de données relationnelles : il stocke les données dans des tables et se pilote avec le langage SQL.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
       <div class="col">
@@ -155,6 +216,21 @@
         
           <!-- ✏️ Texte affiché quand on clique sur la carte « Triggers » : modifie-le ici -->
           <div class="infos d-none"><p>Un trigger (déclencheur) est un bout de code SQL stocké dans la base de données et exécuté automatiquement lorsqu’un événement se produit sur une table : insertion, modification ou suppression. Il permet par exemple de vérifier des règles ou de garder un historique.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>Cours de bases de données (MySQL)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card hover-lift h-100 border-0 shadow-sm rounded-4" role="button" tabindex="0"
+          data-bs-toggle="modal" data-bs-target="#modalCompetence">
+          <div class="card-body p-4">
+            <div
+              class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary mb-3">
+              <i class="fa-solid fa-shield-halved"></i></div>
+            <h3 class="h5 fw-bold">Cybersécurité</h3>
+            <p class="small text-body-secondary">Protéger les applications et les données.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Sécurité</span>
+          </div>
+          <!-- ✏️ Texte affiché quand on clique sur la carte « Cybersécurité » : modifie-le ici (ajoute data-niveau="50" à la carte (là où il y a data-bs-toggle) pour afficher une barre de niveau) -->
+          <div class="infos d-none"><p>La cybersécurité regroupe les pratiques qui protègent les applications, les données et les systèmes contre les erreurs et les attaques.</p><p class="mb-1"><strong>Où je l’utilise :</strong></p><ul class="mb-0"><li>TP scolaire : application PHP de cybersécurité (sécurisation à chaque séance, bonnes pratiques)</li></ul><!-- Ajoute ici ce que tu as fait avec cette compétence --></div>
         </article>
       </div>
     </div>
@@ -306,10 +382,9 @@
 
   </main>
 
-  <!-- Pied de page (modèle « Footers » de Bootstrap) -->
+  <!-- Pied de page : menu centré, puis copyright centré -->
   <div class="container">
-    <footer class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-2 py-3 my-4 border-top">
-      <p class="mb-0 text-body-secondary">&copy; 2026 Valentin Beaud</p>
+    <footer class="d-flex flex-column align-items-center gap-2 py-4 my-4 border-top">
       <ul class="nav justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link px-2 text-body-secondary">Projets</a></li>
@@ -317,6 +392,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link px-2 text-body-secondary">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
       </ul>
+      <p class="mb-0 small text-body-secondary">&copy; 2026 Valentin Beaud</p>
     </footer>
   </div>
 

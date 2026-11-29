@@ -14,8 +14,9 @@
 
   <!-- En-tête (modèle « Headers » de Bootstrap) -->
   <header class="bg-body border-bottom sticky-top">
-    <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-2 gap-lg-0 py-3">
-      <div class="col-lg-2 d-none d-lg-block"></div>
+    <!-- 3 blocs : vide | menu | GitHub. Les deux blocs des côtés ont la même largeur (col-lg), donc le menu est toujours centré. -->
+    <div class="container d-flex flex-wrap align-items-center justify-content-center gap-2 gap-lg-0 py-3">
+      <div class="col-lg d-none d-lg-block"></div>
       <ul class="nav nav-pills col-12 col-lg-auto justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link">Projets</a></li>
@@ -23,7 +24,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
-      <div class="col-12 col-lg-2 d-flex justify-content-center justify-content-lg-end">
+      <div class="col-12 col-lg d-flex justify-content-center justify-content-lg-end">
         <a class="btn btn-outline-secondary" href="https://github.com/vbeaud30" target="_blank"
           rel="noopener noreferrer"><i class="fa-brands fa-github me-2"></i>GitHub</a>
       </div>
@@ -144,10 +145,9 @@
 
   </main>
 
-  <!-- Pied de page (modèle « Footers » de Bootstrap) -->
+  <!-- Pied de page : menu centré, puis copyright centré -->
   <div class="container">
-    <footer class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-2 py-3 my-4 border-top">
-      <p class="mb-0 text-body-secondary">&copy; 2026 Valentin Beaud</p>
+    <footer class="d-flex flex-column align-items-center gap-2 py-4 my-4 border-top">
       <ul class="nav justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link px-2 text-body-secondary">Projets</a></li>
@@ -155,6 +155,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link px-2 text-body-secondary">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
       </ul>
+      <p class="mb-0 small text-body-secondary">&copy; 2026 Valentin Beaud</p>
     </footer>
   </div>
 </body>

@@ -13,8 +13,9 @@
 <body class="d-flex flex-column min-vh-100 bg-body-tertiary">
 
   <header class="bg-body border-bottom sticky-top">
-    <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-2 gap-lg-0 py-3">
-      <div class="col-lg-2 d-none d-lg-block"></div>
+    <!-- 3 blocs : vide | menu | GitHub. Les deux blocs des côtés ont la même largeur (col-lg), donc le menu est toujours centré. -->
+    <div class="container d-flex flex-wrap align-items-center justify-content-center gap-2 gap-lg-0 py-3">
+      <div class="col-lg d-none d-lg-block"></div>
       <ul class="nav nav-pills col-12 col-lg-auto justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link active" aria-current="page">Projets</a></li>
@@ -22,7 +23,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
-      <div class="col-12 col-lg-2 d-flex justify-content-center justify-content-lg-end">
+      <div class="col-12 col-lg d-flex justify-content-center justify-content-lg-end">
         <a class="btn btn-outline-secondary" href="https://github.com/vbeaud30" target="_blank"
           rel="noopener noreferrer"><i class="fa-brands fa-github me-2"></i>GitHub</a>
       </div>
@@ -32,7 +33,7 @@
     <p class="text-primary fw-bold small mb-2">RÉALISATIONS</p>
     <h1 class="display-5 fw-bold text-body-emphasis">Mes projets</h1>
     <div class="col-lg-7 mx-auto">
-      <p class="lead text-body-secondary mb-0">Mon stage, mon projet scolaire et mon projet personnel. Choisis une catégorie pour filtrer.</p>
+      <p class="lead text-body-secondary mb-0">Mon stage et mes projets scolaires. Choisis une catégorie pour filtrer.</p>
 
     </div>
   </section>
@@ -99,29 +100,29 @@
           </div>
         </article>
       </div>
-      <div class="col" data-categorie="perso">
+      <div class="col" data-categorie="ecole">
         <article class="card hover-lift h-100 border-0 shadow-sm rounded-4">
           <div class="card-body p-4">
             <div class="d-flex align-items-center gap-3 mb-3">
-              <div class="icon-box d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-warning flex-shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
-              <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis fw-medium">Cybersécurité · Projet personnel</span>
+              <div class="icon-box d-inline-flex align-items-center justify-content-center rounded-3 bg-gradient fs-3 text-bg-primary flex-shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+              <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium">Cybersécurité · TP scolaire</span>
             </div>
             <h2 class="h4 fw-bold">Application PHP de cybersécurité</h2>
-            <p class="mb-2"><strong>Titre de la situation :</strong> Développement d’une application en PHP visant à sécuriser</p>
-            <p class="text-body-secondary"><strong class="text-body">Descriptif de la situation :</strong> J’ai réalisé une application en PHP dont l’objectif est la sécurisation, dans le domaine de la cybersécurité.</p>
+            <p class="mb-2"><strong>Titre de la situation :</strong> Sécurisation progressive d’une application PHP</p>
+            <p class="text-body-secondary"><strong class="text-body">Descriptif de la situation :</strong> TP réalisé en cours : à chaque séance, nous sécurisons l’application PHP et la rendons moins vulnérable. Ce TP nous apprend les bonnes pratiques de sécurité.</p>
             <div class="row row-cols-1 row-cols-sm-3 g-3 mb-3">
-            <div class="col">
-              <p class="small text-body-secondary mb-0">Cadre de réalisation</p><strong>Projet personnel</strong>
+              <div class="col">
+                <p class="small text-body-secondary mb-0">Lieu</p><strong>Lycée de la CCI de Nîmes</strong>
+              </div>
+              <div class="col">
+                <p class="small text-body-secondary mb-0">Cadre de réalisation</p><strong>TP, BTS SIO option SLAM</strong>
+              </div>
+              <div class="col">
+                <p class="small text-body-secondary mb-0">Objectif</p><strong>Réduire les vulnérabilités</strong>
+              </div>
             </div>
-            <div class="col">
-              <p class="small text-body-secondary mb-0">Langage</p><strong>PHP</strong>
-            </div>
-            <div class="col">
-              <p class="small text-body-secondary mb-0">Domaine</p><strong>Cybersécurité</strong>
-            </div>
-            </div>
-            <p class="small fw-bold mb-2">Technologies utilisées :</p>
-            <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis fw-medium me-1">PHP</span><span class="badge rounded-pill bg-warning-subtle text-warning-emphasis fw-medium me-1">Cybersécurité</span>
+            <p class="small fw-bold mb-2">Technologies et notions :</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium me-1">PHP</span><span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium me-1">Cybersécurité</span><span class="badge rounded-pill bg-primary-subtle text-primary-emphasis fw-medium me-1">Bonnes pratiques</span>
           </div>
         </article>
       </div>
@@ -133,10 +134,9 @@
     </div>
   </main>
 
-  <!-- Pied de page (modèle « Footers » de Bootstrap) -->
+  <!-- Pied de page : menu centré, puis copyright centré -->
   <div class="container">
-    <footer class="d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-2 py-3 my-4 border-top">
-      <p class="mb-0 text-body-secondary">&copy; 2026 Valentin Beaud</p>
+    <footer class="d-flex flex-column align-items-center gap-2 py-4 my-4 border-top">
       <ul class="nav justify-content-center">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Accueil</a></li>
         <li class="nav-item"><a href="projets.html" class="nav-link px-2 text-body-secondary">Projets</a></li>
@@ -144,6 +144,7 @@
         <li class="nav-item"><a href="veille.html" class="nav-link px-2 text-body-secondary">Veille techno</a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
       </ul>
+      <p class="mb-0 small text-body-secondary">&copy; 2026 Valentin Beaud</p>
     </footer>
   </div>
   <script src="js/projets.js"></script>
